@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.woff binary
+*.zip binary
+dist/Sprout.html -text linguist-generated=true
