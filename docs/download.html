@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#67c9ff">
+<link rel="icon" href="data:,">
+<title>下载离线版 · 芽芽大冒险</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:32px 16px;
+  color:#2c2638;background:linear-gradient(#67c9ff,#c3efff 70%,#fff2c3);font:16px/1.6 system-ui,sans-serif}
+main{width:min(100%,24rem);text-align:center}
+img{display:block;image-rendering:pixelated;width:144px;margin:0 auto 12px}
+h1{font-size:clamp(1.9rem,8vw,2.375rem);margin:0;font-weight:900;line-height:1.35;letter-spacing:.06em;
+  color:#fffbe9;-webkit-text-stroke:.14em #2c2638;paint-order:stroke fill;text-shadow:0 4px #2c2638}
+p{margin:8px 0 22px}
+a{color:inherit;text-underline-offset:4px}
+a[download]{background:#fff7dd;border:3px solid;border-radius:12px;text-decoration:none;
+  display:flex;align-items:center;gap:12px;padding:14px 16px 17px;margin:0 0 16px;
+  box-shadow:inset 0 -5px #dcb587,inset 0 3px #fff,0 4px #2c2638;line-height:1.5;font-weight:750}
+a[download="Sprout.html"]{background:#ffda52;box-shadow:inset 0 -5px #ff9b22,inset 0 3px #fff196,0 4px #2c2638}
+a[download]:active{transform:translateY(3px)}
+a[download] span{margin-left:auto;font-size:.875rem;font-weight:500}
+svg{width:20px;height:20px;flex:none;fill:currentColor}
+aside{font-size:.94rem;text-align:left;padding:5px 6px 0;line-height:1.75}
+footer{margin-top:20px}
+@media(max-width:350px){a[download]{gap:8px;padding-inline:10px}}
+</style>
+</head>
+<body>
+<main>
+  <img width="144" height="92" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAuCAYAAACLQF8AAAAE2ElEQVR4AeyYP2xObxTHz0tCJCImg4gJIXRnsWhEFyKhEguTpAaTrgajWhhYmYSIhslQiVhq6tIOTSuaNJaakA4I6n6evOc69+lz///RJu8vv8/7nOec85z7nO997r3SLTL4L1OBgUCZ8ogMBBoIlKNATnhwgja7QMcOHV/zyekpDq/9/rQWTyoaG/oEIcylyVXxwV+x39LLcgW6efLgGpSunLGABn38dOIIc+7AIQE/njXn5AA5jIBdhUyBEGbi2S4B7CoX8Ndo4zRvwQ/kMxJTYV5+WMAtr6d3O9wk46e3dV8PSGEE7CpkCuQK7nnkhjZ+EACojSCMFoQBfIjD+PXOL5lbeN/D7oJUgTgxE29fiHy+6vbR5CnSZmkeuID6OD3MAR88Pb9TEAbKiFPn5HB9SBWIYBvQII3SuMVei9Pki8I6sHld2LFAnBiLPT12IzYH28aK2jSKSD6sRxxGIA+wm4R9Q5GaTiCSEcSij5YtwmPmw1qbU9SmcfDzOTmA3z5uzJuA/WoP2Hk1nUAuiXeNxTkDP+qaWxZ5sqKzUiONK3kLNY8xL7dwvMSHxwl0991ib3z0mwhNF7kKebPbZXxyh7C2yBJyaBKwYXZ+SopALrAWsKvAieEp0aeDk4Qvq5YTiAQaHb+9O1+kGuJwHVBRsIvg59cRqcj1bE4sEM5YJCYZVDk5lPMbxVcGu76ISJwOiz099ro2B9vGEgLZwGa3aRRBLPpo2d54zHxYqzn5AvFIga4oOeqd5u6XXJqarrW0dmqi/ehgpyb2A/TpfXgSAqEcavbT3VeK9xLEX6xj+2Xi1hchN87bgIZ7XTTw4UkIFPfZV5J3jfqc7amrsbRR77De8bS8Kn6tqdcI1XAi1fzwrBcIEcwnnIsosUhRPLShKr6Lp6/J0OHhQkvL5GpB9u6eAHWkjPRGrh9OCEQCiYDtJ+MjBth+3M71zuqdtjFrzy9/tNNM28/V2nqtzMUVgwmBqEHjgB2CGIRim8bHKwQKbHidQAXWBFPq/NUuWLAhJx+TOh+exgQq3M/D+yIWb6H/PvLnLj1jvYuHfjgx0fuV14OGnR35dB4aawvEyQGKMwK2srK0qGZw5D0CGsRGFIW5jdm5+nNHRIg+LAjC68GCz/0TJoqH6tQSiJfj0JELAhTnL3iArQyPjAkigfON3RCxOGfyBxGUZKQ/i9avnBmRoXuvnCP0ZxMXiH4QAxEAO3Il/sdHDLATwWhSS6BovUwf3OLARjAFPz4LIinWX8ausp7GIe06xCAUryUQd+7E4h9Xd/XsqBMKYcA5+z/DI2MC/akbtNGyI4upBdjsgbEtagnEptggIgFzxZ/jpymFeRl0HWOZdXVzawvEBhAJrCj+KXq87YfMHv3uYA2NloE1up5azLugEYHYKO8eFQWhAH8I1+jlvTKbR19Qlx/ZoVpt+xoRCHHYKKIAp0nBD1d+bpeZxd4/ni/JTB4239jUomYXNCKQiqGj3Tg+ndNYE2g9W1t9TY+NCJS3qTYaaaNmqI9OBOLCtqE3Uw+kKtTqks4Esk2dGr4uVbF1urD/i0B+Y5yuNPzcrucbQqCumy5zvU4F4pT4mwv5bE4oHvLZNU3anQrExmnOgm8dnsPmY3vhVqedC9RqNy0UHwiUI+pAoByB/gIAAP//8y+avgAAAAZJREFUAwC/s9iKcOdQwgAAAABJRU5ErkJggg==" alt="">
+  <h1>芽芽大冒险</h1>
+  <p>离线版 · 30 章 · 300 关</p>
+  <a href="./index.html" download="Sprout.html">
+    <svg aria-hidden="true" viewBox="0 0 20 20"><path id="arrow" d="M8 1h4v8h4v2h-2v2h-2v2H8v-2H6v-2H4V9h4zM1 14h3v3h12v-3h3v6H1z"/></svg>
+    下载 HTML<span>289 KB</span>
+  </a>
+  <a href="./Sprout-offline.zip" download="Sprout-offline.zip">
+    <svg aria-hidden="true" viewBox="0 0 20 20"><use href="#arrow"/></svg>
+    下载 ZIP<span>125 KB</span>
+  </a>
+  <aside>两种格式任选一种。ZIP 解压后就是同一个 Sprout.html。<br>在 iPhone 或 iPad 上，建议用 Safari 下载，再到「文件」里的「下载项」查看。</aside>
+  <footer><a href="./">直接在线玩</a></footer>
+</main>
+</body>
+</html>
